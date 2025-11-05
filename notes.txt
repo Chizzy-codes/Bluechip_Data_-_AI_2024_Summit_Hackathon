@@ -1,0 +1,6 @@
+Gender : 1(Male), 0(Female)
+Married: 1(Yes), 0(No)
+Education: 0(Graduate) 1(Not graduate)
+Self Employed : 0(No) 1 (Yes)
+Property Area: 2(Urban) 1(Semiurban) 0(Rural)
+
